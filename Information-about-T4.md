@@ -13,12 +13,14 @@
 * You can use you use c# or vb to code the logic
 * You can use the full power of the .net framework
 
-## Designtime Templates
+## Templates
+
+### Designtime 
 
 * Uses Custom Tool TextTemplatingFileGenerator
 * Running the custom tool creates the Textfile
 
-## Runtime Templates 
+### Runtime 
 
 * Uses Custom Tool TextTemplatingFilePreprocessor
 * Running the custom tool creates a class that can be used to generate the Textfile at Runtime
