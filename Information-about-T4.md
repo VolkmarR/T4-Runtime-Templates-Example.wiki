@@ -3,7 +3,7 @@
 ## What is T4?
 
 * T4 stands for Text Template Transformation Toolkit
-* It's part of Visual Studio since 2008 
+* It's part of Microsoft Visual Studio since 2008 
 * It can be used to generate text files
 
 ## Why use T4
@@ -12,6 +12,16 @@
 * The syntax looks very familiar, if you ever used asp.net
 * You can use you use c# or vb to code the logic
 * You can use the full power of the .net framework
+
+## Designtime Templates
+
+* Uses Custom Tool TextTemplatingFileGenerator
+* Running the custom tool creates the Textfile
+
+## Runtime Templates 
+
+* Uses Custom Tool TextTemplatingFilePreprocessor
+* Running the custom tool creates a class that can be used to generate the Textfile at Runtime
 
 ## More information about T4
 
